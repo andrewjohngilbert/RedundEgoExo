@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-81D6829LG0"></script>
@@ -12,129 +12,134 @@
 
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="AdaMVS is a redundancy-aware Ego–Exo fusion framework for proficiency estimation, accepted at ECCV 2026.">
-  <meta property="og:title" content="Moving Beyond More Views: Redundancy-Aware Ego–Exo Fusion for Proficiency Estimation"/>
-  <meta property="og:description" content="AdaMVS learns which exocentric views to use and VIB-GB learns how to fuse them robustly, reducing redundancy and overfitting in Ego–Exo proficiency estimation."/>
-  <meta property="og:image" content="assets/AdaMVS_Teaser.jpg"/>
-  <meta property="og:image:width" content="1200"/>
-  <meta property="og:image:height" content="630"/>
+  <title>Moving Beyond More Views: Redundancy-Aware Ego–Exo Fusion for Proficiency Estimation</title>
+  <meta name="description" content="ECCV 2026 paper by Xu Dong, Wanqing Li, Anthony Adeyemi-Ejeye and Andrew Gilbert on redundancy-aware Ego–Exo fusion and AdaMVS for proficiency estimation.">
+  <meta name="keywords" content="ECCV 2026, EgoExo, proficiency estimation, action quality assessment, multiview learning, view selection, AdaMVS, VIB-GB">
+  <meta name="author" content="Xu Dong, Wanqing Li, Anthony Adeyemi-Ejeye, Andrew Gilbert">
+  <link rel="canonical" href="https://andrewjohngilbert.github.io/RedundEgoExo/">
+
+  <!-- Sharing previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://andrewjohngilbert.github.io/RedundEgoExo/">
+  <meta property="og:title" content="Moving Beyond More Views: Redundancy-Aware Ego–Exo Fusion for Proficiency Estimation">
+  <meta property="og:description" content="AdaMVS learns which exocentric views to use and VIB-GB learns how to fuse them robustly, reducing redundancy and overfitting in Ego–Exo proficiency estimation.">
+  <meta property="og:image" content="https://andrewjohngilbert.github.io/RedundEgoExo/assets/AdaMVS_Teaser.jpg">
+  <meta property="og:image:width" content="888">
+  <meta property="og:image:height" content="247">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Moving Beyond More Views: Redundancy-Aware Ego–Exo Fusion for Proficiency Estimation">
-  <meta name="twitter:description" content="ECCV 2026: adaptive view selection and overfitting-aware fusion for Ego–Exo proficiency estimation.">
-  <meta name="twitter:image" content="assets/AdaMVS_Teaser.jpg">
-  <meta name="keywords" content="ECCV 2026, EgoExo, proficiency estimation, action quality assessment, multiview learning, view selection, AdaMVS, VIB-GB">
+  <meta name="twitter:description" content="AdaMVS learns which exocentric views to use and VIB-GB learns how to fuse them robustly, reducing redundancy and overfitting in Ego–Exo proficiency estimation.">
+  <meta name="twitter:image" content="https://andrewjohngilbert.github.io/RedundEgoExo/assets/AdaMVS_Teaser.jpg">
 
-  <title>Moving Beyond More Views: Redundancy-Aware Ego–Exo Fusion for Proficiency Estimation</title>
-  <link rel="icon" type="image/x-icon" href="static/images/favicon-32x32.png">
-  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
-  <link rel="stylesheet" href="static/css/bulma.min.css">
-  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
-  <link rel="stylesheet" href="static/css/bulma-slider.min.css">
-  <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+  <!-- Google Scholar -->
+  <meta name="citation_title" content="Moving Beyond More Views: Redundancy-Aware Ego–Exo Fusion for Proficiency Estimation">
+  <meta name="citation_author" content="Xu Dong">
+  <meta name="citation_author" content="Wanqing Li">
+  <meta name="citation_author" content="Anthony Adeyemi-Ejeye">
+  <meta name="citation_author" content="Andrew Gilbert">
+  <meta name="citation_publication_date" content="2026">
+  <meta name="citation_conference_title" content="European Conference on Computer Vision (ECCV)">
+  <meta name="citation_pdf_url" content="https://andrewjohngilbert.github.io/RedundEgoExo/assets/AdaMVS_ECCV2026.pdf">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Moving Beyond More Views: Redundancy-Aware Ego–Exo Fusion for Proficiency Estimation",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Xu Dong"
+      },
+      {
+        "@type": "Person",
+        "name": "Wanqing Li"
+      },
+      {
+        "@type": "Person",
+        "name": "Anthony Adeyemi-Ejeye"
+      },
+      {
+        "@type": "Person",
+        "name": "Andrew Gilbert"
+      }
+    ],
+    "datePublished": "2026",
+    "url": "https://andrewjohngilbert.github.io/RedundEgoExo/",
+    "description": "ECCV 2026 paper by Xu Dong, Wanqing Li, Anthony Adeyemi-Ejeye and Andrew Gilbert on redundancy-aware Ego–Exo fusion and AdaMVS for proficiency estimation.",
+    "image": "https://andrewjohngilbert.github.io/RedundEgoExo/assets/AdaMVS_Teaser.jpg",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "European Conference on Computer Vision (ECCV)"
+    }
+  }
+  </script>
+
+  <link rel="icon" type="image/png" href="static/images/favicon-32x32.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="static/css/index.css">
-
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/project.css">
   <script defer src="static/js/fontawesome.all.min.js"></script>
-  <script src="static/js/bulma-carousel.min.js"></script>
-  <script src="static/js/bulma-slider.min.js"></script>
-  <script src="static/js/index.js"></script>
-
-  <style>
-    .question-banner { max-width: 900px; margin: 0 auto; }
-    .question-banner h2 { line-height: 1.25; }
-    .feature-card { height: 100%; border-radius: 14px; padding: 1.5rem; background: #f7f7f7; }
-    .result-number { font-size: 2.35rem; font-weight: 700; line-height: 1; margin-bottom: .35rem; }
-    .result-label { font-size: .95rem; color: #555; }
-    .figure-caption { max-width: 900px; margin: 1rem auto 0; }
-    .method-pill { display: inline-block; border-radius: 999px; padding: .25rem .7rem; margin: .15rem; background: #f2f2f2; font-weight: 600; }
-    .faq details { margin-bottom: .8rem; border-bottom: 1px solid #ddd; padding-bottom: .8rem; }
-    .faq summary { cursor: pointer; font-weight: 700; }
-    .bibtex-wrap { position: relative; }
-    .copy-button { position: absolute; top: .6rem; right: .6rem; }
-  </style>
+  <script defer src="static/js/project.js"></script>
 </head>
-<body>
+<body class="project-page">
 
-<section class="hero">
-  <div class="hero-body">
-    <div class="container is-max-desktop">
-      <div class="columns is-centered">
-        <div class="column has-text-centered">
-          <h1 class="title is-1 publication-title">Moving Beyond More Views:<br>Redundancy-Aware Ego–Exo Fusion for Proficiency Estimation</h1>
-
-          <div class="is-size-5 publication-authors">
-            <span class="author-block"><a href="https://www.linkedin.com/in/xudong-442302166/" target="_blank">Xu Dong</a><sup>1</sup>,</span>
-            <span class="author-block"><a href="https://scholars.uow.edu.au/wanqing-li" target="_blank">Wanqing Li</a><sup>2</sup>,</span>
-            <span class="author-block"><a href="https://www.surrey.ac.uk/people/anthony-adeyemi-ejeye" target="_blank">Anthony Adeyemi-Ejeye</a><sup>1</sup>,</span>
-            <span class="author-block"><a href="https://andrewjohngilbert.github.io/" target="_blank">Andrew Gilbert</a><sup>1</sup></span>
-          </div>
-
-          <div class="is-size-5 publication-authors">
-            <span class="author-block"><sup>1</sup> University of Surrey &nbsp; <sup>2</sup> University of Wollongong<br>
-              <strong>European Conference on Computer Vision (ECCV), 2026</strong>
-            </span>
-          </div>
-
-          <div class="publication-links" style="margin-top:1.5rem;">
-            <span class="link-block">
-              <a href="assets/AdaMVS_ECCV2026.pdf" target="_blank" class="external-link button is-normal is-rounded is-dark">
-                <span class="icon"><i class="fas fa-file-pdf"></i></span><span>Paper</span>
-              </a>
-            </span>
-                      <!-- Video link -->
-                   <span class="link-block">
-                     <a href="https://www.youtube.com/watch?v=fYZPMqbJvb0" target="_blank"
-                     class="external-link button is-normal is-rounded is-dark">
-                     <span class="icon">
-                       <i class="fas fa-file-video"></i>
-                     </span>
-                     <span>Video</span>
-                   </a>
-                 </span>            
-            <span class="link-block">
-              <a href="https://arxiv.org/abs/2608.25736" target="_blank" class="external-link button is-normal is-rounded is-dark">
-                <span class="icon"><i class="fas fa-file-pdf"></i></span><span>Arxiv</span>
-              </a>
-            </span>  
-      <span class="link-block">
-        <a href="assets/AdaMVS_ECCV2026_Poster.png" target="_blank" class="external-link button is-medium is-rounded is-dark">
-          <span class="icon"><i class="fas fa-file-image"></i></span><span>Poster</span>
-        </a>
-      </span>                        
-            <span class="link-block">
-              <a href="https://github.com/dx199771/AdaMVS" target="_blank" class="external-link button is-normal is-rounded is-dark">
-                <span class="icon"><i class="fab fa-github"></i></span><span>Code</span>
-              </a>
-            </span>
-          </div>
-        </div>
-      </div>
+  <div class="site-bar">
+    <div class="site-bar-inner">
+      <a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a>
+      <nav aria-label="Main site">
+        <a href="https://andrewjohngilbert.github.io/research/">Research</a>
+        <a href="https://andrewjohngilbert.github.io/publications/">Publications</a>
+        <a href="https://andrewjohngilbert.github.io/phd/">PhD opportunities</a>
+      </nav>
     </div>
   </div>
-</section>
 
-<section class="section pt-0">
-  <div class="container is-max-desktop question-banner has-text-centered">
-    <h2 class="title is-2">Are more camera views always better?</h2>
+  <main>
+  <header class="project-header">
+    <div class="container">
+      <h1 class="publication-title">Moving Beyond More Views:<br>Redundancy-Aware Ego–Exo Fusion for Proficiency Estimation</h1>
+      <div class="publication-authors">
+        <span class="author-block"><a href="https://www.linkedin.com/in/xudong-442302166/" target="_blank" rel="noopener">Xu Dong</a><sup>1</sup>,</span>
+        <span class="author-block"><a href="https://scholars.uow.edu.au/wanqing-li" target="_blank" rel="noopener">Wanqing Li</a><sup>2</sup>,</span>
+        <span class="author-block"><a href="https://www.surrey.ac.uk/people/anthony-adeyemi-ejeye" target="_blank" rel="noopener">Anthony Adeyemi-Ejeye</a><sup>1</sup>,</span>
+        <span class="author-block"><a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a><sup>1</sup></span>
+      </div>
+      <div class="affiliations">
+        <span><sup>1</sup> University of Surrey</span>
+        <span><sup>2</sup> University of Wollongong</span>
+      </div>
+      <p class="venue">European Conference on Computer Vision (ECCV) 2026</p>
+      <div class="publication-links">
+        <a class="button" href="assets/AdaMVS_ECCV2026.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Paper</span></a>
+        <a class="button" href="https://arxiv.org/abs/2608.25736" target="_blank" rel="noopener"><span class="icon"><i class="ai ai-arxiv" aria-hidden="true"></i></span><span>arXiv</span></a>
+        <a class="button" href="https://www.youtube.com/watch?v=fYZPMqbJvb0" target="_blank" rel="noopener"><span class="icon"><i class="fab fa-youtube" aria-hidden="true"></i></span><span>Video</span></a>
+        <a class="button" href="assets/AdaMVS_ECCV2026_Poster.png" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-image" aria-hidden="true"></i></span><span>Poster</span></a>
+        <a class="button" href="https://github.com/dx199771/AdaMVS" target="_blank" rel="noopener"><span class="icon"><i class="fab fa-github" aria-hidden="true"></i></span><span>Code</span></a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section is-tight">
+    <div class="container is-max-desktop question-banner has-text-centered">
+    <h2 class="title is-3">Are more camera views always better?</h2>
     <p class="subtitle is-4">No. In Ego–Exo proficiency estimation, redundant or noisy exocentric views can dilute useful motion cues and increase overfitting.</p>
     <p class="is-size-5"><strong>We learn both which views to look at and how to fuse them.</strong> AdaMVS selects informative views, while VIB-GB regularises the fused representation to suppress view-specific overfitting.</p>
   </div>
-</section>
+  </section>
 
-<section class="hero teaser">
-  <div class="container is-max-desktop">
+  <section class="section is-tight">
+    <div class="container is-max-desktop">
     <div class="hero-body">
-      <img src="assets/AdaMVS_Teaser.jpg" alt="Multi-exo-view fusion challenge and AdaMVS view selection">
-      <h2 class="subtitle has-text-centered figure-caption">
-        Conventional fusion treats all viewpoints as useful. Our analysis shows that some exocentric views contribute little information, and adding views can even reduce accuracy. AdaMVS instead learns to prioritise informative views before fusion.
-      </h2>
+      <img src="assets/AdaMVS_Teaser.jpg" alt="Multi-exo-view fusion challenge and AdaMVS view selection" width="888" height="247">
+      <p class="figure-caption">Conventional fusion treats all viewpoints as useful. Our analysis shows that some exocentric views contribute little information, and adding views can even reduce accuracy. AdaMVS instead learns to prioritise informative views before fusion.</p>
     </div>
   </div>
-</section>
+  </section>
 
-<section class="section hero is-light">
-  <div class="container is-max-desktop">
+  <section class="section is-band" id="abstract">
+    <div class="container is-max-desktop">
     <div class="columns is-centered has-text-centered">
       <div class="column is-four-fifths">
         <h2 class="title is-3">Abstract</h2>
@@ -146,11 +151,20 @@
       </div>
     </div>
   </div>
-</section>
+  </section>
 
-<section class="section">
-  <div class="container is-max-desktop">
-    <h2 class="title is-3 has-text-centered">Two problems, two complementary solutions</h2>
+  <section class="section" id="video">
+    <div class="container">
+      <h2 class="title is-3">Video</h2>
+      <div class="publication-video">
+        <iframe src="https://www.youtube.com/embed/fYZPMqbJvb0" title="Video presentation: Moving Beyond More Views: Redundancy-Aware Ego–Exo Fusion for Proficiency Estimation" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="section is-band">
+    <div class="container is-max-desktop">
+    <h2 class="title is-3">Two problems, two complementary solutions</h2>
     <div class="columns">
       <div class="column">
         <div class="feature-card">
@@ -170,44 +184,21 @@
       </div>
     </div>
   </div>
-</section>
+  </section>
 
-
-<!-- Youtube video -->
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <!-- Paper video. -->
-      <h2 class="title is-3">Video Presentation</h2>
-      <div class="columns is-centered has-text-centered">
-        <div class="column is-four-fifths">
-          
-          <div class="publication-video">
-            <!-- Youtube embed code here -->
-            <iframe src="https://www.youtube.com/embed/fYZPMqbJvb0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- End youtube video -->
-
-<section class="hero teaser">
-  <div class="container is-max-desktop">
+  <section class="section">
+    <div class="container is-max-desktop">
     <div class="hero-body">
       <h2 class="title is-3">Architecture</h2>
-      <img src="assets/AdaMVS_System.jpg" alt="AdaMVS and VIB-GB architecture">
-      <h2 class="subtitle has-text-centered figure-caption">
-        The egocentric stream captures fine-grained motion cues, while Exo-AdaMVS scores and selects informative exocentric views. Ego–Exo AdaMVS then fuses the streams, and VIB-GB regularises training to reduce overfitting before ordinal proficiency estimation.
-      </h2>
+      <img src="assets/AdaMVS_System.jpg" alt="AdaMVS and VIB-GB architecture" width="3166" height="1516" loading="lazy">
+      <p class="figure-caption">The egocentric stream captures fine-grained motion cues, while Exo-AdaMVS scores and selects informative exocentric views. Ego–Exo AdaMVS then fuses the streams, and VIB-GB regularises training to reduce overfitting before ordinal proficiency estimation.</p>
     </div>
   </div>
-</section>
+  </section>
 
-<section class="section hero is-light">
-  <div class="container is-max-desktop">
-    <h2 class="title is-3 has-text-centered">Key results</h2>
+  <section class="section is-band">
+    <div class="container is-max-desktop">
+    <h2 class="title is-3">Key results</h2>
     <div class="columns is-multiline has-text-centered">
       <div class="column is-one-third">
         <div class="feature-card">
@@ -228,13 +219,11 @@
         </div>
       </div>
     </div>
-
     <div class="content has-text-justified mt-5">
       <p>
         Across pretrained backbones, the proposed framework consistently improves over conventional Ego–Exo fusion. On EgoExo-4D, AdaMVS reaches 53.0% with K400 features, compared with 47.5% for SkillFormer. The ablation study also shows the complementarity of the two ideas: AdaMVS improves the ego–exo baseline from 45.5% to 48.0%, while the complete AdaMVS + CORN + VIB-GB configuration reaches 51.0% in the controlled ablation setting.
       </p>
     </div>
-
     <h3 class="title is-4 mt-6">Efficiency</h3>
     <div class="columns is-vcentered">
       <div class="column is-one-third has-text-centered">
@@ -250,22 +239,22 @@
       </div>
     </div>
   </div>
-</section>
+  </section>
 
-<section class="section">
-  <div class="container is-max-desktop">
+  <section class="section">
+    <div class="container is-max-desktop">
     <h2 class="title is-3">What does AdaMVS actually select?</h2>
-    <img src="assets/AdaMVS_ViewSelection.jpg" alt="Qualitative AdaMVS view selection results">
+    <img src="assets/AdaMVS_ViewSelection.jpg" alt="Qualitative AdaMVS view selection results" width="2216" height="1634" loading="lazy">
     <div class="content has-text-justified figure-caption">
       <p>
         In successful cases, high-scoring views provide clearer and more discriminative cues, while low-scoring views are often affected by occlusion, blur, or redundant content. The model selects the Top-2 exocentric views and prunes the rest. Failure cases occur when viewpoints contain highly overlapping information and receive similar scores.
       </p>
     </div>
   </div>
-</section>
+  </section>
 
-<section class="section hero is-light">
-  <div class="container is-max-desktop">
+  <section class="section is-band">
+    <div class="container is-max-desktop">
     <h2 class="title is-3">Datasets</h2>
     <div class="columns">
       <div class="column">
@@ -282,113 +271,79 @@
       </div>
     </div>
   </div>
-</section>
+  </section>
 
-<section class="section">
-  <div class="container is-max-desktop has-text-centered">
-    <h2 class="title is-3">Want to explore the details?</h2>
-    <p class="subtitle">Read the ECCV paper or explore the implementation.</p>
-    <div class="publication-links">
-      <span class="link-block">
-        <a href="assets/AdaMVS_ECCV2026.pdf" target="_blank" class="external-link button is-medium is-rounded is-dark">
-          <span class="icon"><i class="fas fa-file-pdf"></i></span><span>Download Paper</span>
-        </a>
-      </span>
-      <span class="link-block">
-        <a href="https://www.youtube.com/watch?v=fYZPMqbJvb0 " target="_blank" class="external-link button is-medium is-rounded is-dark">
-          <span class="icon"><i class="fab fa-youtube"></i></span><span>Video</span>
-        </a>
-      </span>
-      <span class="link-block">
-        <a href="https://github.com/dx199771/AdaMVS" target="_blank" class="external-link button is-medium is-rounded is-dark">
-          <span class="icon"><i class="fab fa-github"></i></span><span>Code</span>
-        </a>
-      </span>      
-      <span class="link-block">
-        <a href="assets/AdaMVS_ECCV2026_Poster.png" target="_blank" class="external-link button is-medium is-rounded is-dark">
-          <span class="icon"><i class="fab fa-file-image"></i></span><span>Poster</span>
-        </a>
-      </span>      
-    </div>
-  </div>
-</section>
-
-
-<!-- Paper poster -->
-
-  <section class="hero is-small is-light">
-  <div class="hero-body">
+  <section class="section" id="poster">
     <div class="container">
-      <h2 class="title">Poster</h2>
-
-      <iframe  src="assets/AdaMVS_ECCV2026_Poster.png" width="100%" height="1000">
-          </iframe>
-        
+      <h2 class="title is-3">Poster</h2>
+      <a href="assets/AdaMVS_ECCV2026_Poster.png" target="_blank" rel="noopener"><img src="assets/AdaMVS_ECCV2026_Poster.png" alt="Poster for Moving Beyond More Views: Redundancy-Aware Ego–Exo Fusion for Proficiency Estimation" width="4032" height="2880" loading="lazy"></a>
+      <div class="publication-links">
+        <a class="button" href="assets/AdaMVS_ECCV2026_Poster.png" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-image" aria-hidden="true"></i></span><span>Open the poster</span></a>
       </div>
     </div>
   </section>
 
-<!--End paper poster -->
-<section class="section hero is-light faq">
-  <div class="container is-max-desktop">
-    <h2 class="title is-3">Frequently Asked Questions</h2>
-    <details open>
-      <summary>Why can adding more exocentric views hurt?</summary>
-      <p class="mt-2">Extra cameras may add duplicated, noisy, blurred, or occluded observations. Static fusion gives these weak views too much influence and also increases the capacity available for view-specific overfitting.</p>
-    </details>
-    <details>
-      <summary>Does AdaMVS need labels saying which camera is best?</summary>
-      <p class="mt-2">No. View importance is learned weakly from the proficiency-estimation task loss, without explicit view-level supervision.</p>
-    </details>
-    <details>
-      <summary>What is the role of VIB-GB?</summary>
-      <p class="mt-2">VIB compresses redundant latent information, while Gradient Blending reweights ego and exo learning according to branch-level overfitting. Together they improve generalisation after view selection.</p>
-    </details>
-    <details>
-      <summary>Can the method work with a different number of views?</summary>
-      <p class="mt-2">The selector is designed to be view-number agnostic through shared queries and permutation-invariant Transformer processing, allowing it to adapt to varying numbers of exocentric views.</p>
-    </details>
-  </div>
-</section>
+  <section class="section is-band" id="explore">
+    <div class="container has-text-centered">
+      <h2 class="title is-3">Want to explore the details?</h2>
+      <p>Read the ECCV paper or explore the implementation.</p>
+      <div class="publication-links">
+        <a class="button" href="assets/AdaMVS_ECCV2026.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Paper</span></a>
+        <a class="button" href="https://arxiv.org/abs/2608.25736" target="_blank" rel="noopener"><span class="icon"><i class="ai ai-arxiv" aria-hidden="true"></i></span><span>arXiv</span></a>
+        <a class="button" href="https://www.youtube.com/watch?v=fYZPMqbJvb0" target="_blank" rel="noopener"><span class="icon"><i class="fab fa-youtube" aria-hidden="true"></i></span><span>Video</span></a>
+        <a class="button" href="assets/AdaMVS_ECCV2026_Poster.png" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-image" aria-hidden="true"></i></span><span>Poster</span></a>
+        <a class="button" href="https://github.com/dx199771/AdaMVS" target="_blank" rel="noopener"><span class="icon"><i class="fab fa-github" aria-hidden="true"></i></span><span>Code</span></a>
+      </div>
+    </div>
+  </section>
 
-<section class="section" id="BibTeX">
-  <div class="container is-max-desktop content bibtex-wrap">
-    <h2 class="title">BibTeX</h2>
-    <button class="button is-small copy-button" onclick="copyBibtex()">Copy BibTeX</button>
-    <pre><code id="bibtex">@inproceedings{Dong2026AdaMVS,
+  <section class="section faq" id="faq">
+    <div class="container">
+      <h2 class="title is-3">Frequently Asked Questions</h2>
+      <details open>
+        <summary>Why can adding more exocentric views hurt?</summary>
+        <p>Extra cameras may add duplicated, noisy, blurred, or occluded observations. Static fusion gives these weak views too much influence and also increases the capacity available for view-specific overfitting.</p>
+      </details>
+      <details>
+        <summary>Does AdaMVS need labels saying which camera is best?</summary>
+        <p>No. View importance is learned weakly from the proficiency-estimation task loss, without explicit view-level supervision.</p>
+      </details>
+      <details>
+        <summary>What is the role of VIB-GB?</summary>
+        <p>VIB compresses redundant latent information, while Gradient Blending reweights ego and exo learning according to branch-level overfitting. Together they improve generalisation after view selection.</p>
+      </details>
+      <details>
+        <summary>Can the method work with a different number of views?</summary>
+        <p>The selector is designed to be view-number agnostic through shared queries and permutation-invariant Transformer processing, allowing it to adapt to varying numbers of exocentric views.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="section is-band" id="BibTeX">
+    <div class="container">
+      <h2 class="title is-3">BibTeX</h2>
+      <div class="bibtex-wrap">
+        <div class="bibtex-tools"><button class="button is-small copy-button" type="button" data-copy-bibtex>Copy BibTeX</button></div>
+        <pre><code id="bibtex">@inproceedings{Dong2026AdaMVS,
   author    = {Xu Dong and Wanqing Li and Anthony Adeyemi-Ejeye and Andrew Gilbert},
   title     = {Moving Beyond More Views: Redundancy-Aware Ego--Exo Fusion for Proficiency Estimation},
   booktitle = {European Conference on Computer Vision (ECCV)},
   year      = {2026}
 }</code></pre>
-  </div>
-</section>
-
-<footer class="footer">
-  <div class="container">
-    <div class="columns is-centered">
-      <div class="column is-8">
-        <div class="content">
-          <p>
-            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a>, adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page. This website is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
-          </p>
-        </div>
       </div>
     </div>
-  </div>
-</footer>
+  </section>
+  </main>
 
-<script>
-function copyBibtex() {
-  const text = document.getElementById('bibtex').innerText;
-  navigator.clipboard.writeText(text).then(() => {
-    const button = document.querySelector('.copy-button');
-    const oldText = button.innerText;
-    button.innerText = 'Copied!';
-    setTimeout(() => button.innerText = oldText, 1500);
-  });
-}
-</script>
+  <footer class="footer">
+    <p>Part of the research of <a href="https://andrewjohngilbert.github.io/">Dr Andrew Gilbert</a>, University of Surrey. See <a href="https://andrewjohngilbert.github.io/publications/">all publications</a>.</p>
+    <p class="share">Share this page:
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fandrewjohngilbert.github.io%2FRedundEgoExo%2F" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fandrewjohngilbert.github.io%2FRedundEgoExo%2F&amp;text=Moving%20Beyond%20More%20Views%3A%20Redundancy-Aware%20Ego%E2%80%93Exo%20Fusion%20for%20Proficiency%20Estimation" target="_blank" rel="noopener">X</a> ·
+      <button type="button" data-copy-link>Copy link</button>
+    </p>
+    <p>Built with the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener">Academic Project Page Template</a>, adopted from <a href="https://nerfies.github.io" target="_blank" rel="noopener">Nerfies</a>. Licensed under <a rel="license noopener" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.</p>
+  </footer>
 
 </body>
 </html>
